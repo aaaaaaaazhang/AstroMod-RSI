@@ -1,0 +1,26 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Feature caches, model checkpoints, and transfer archives
+/cache/
+/data/
+*.pt
+*.pth
+*.ckpt
+*.tar.gz
+*.zip
+
+# Local paper drafts & internal document-generation helpers
+reports/
+scripts/build_experiment_report.py
+scripts/build_final_paper.py
+astromod_rsi/utils/omml_math.py
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

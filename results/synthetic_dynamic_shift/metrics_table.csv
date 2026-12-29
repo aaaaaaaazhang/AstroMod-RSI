@@ -1,0 +1,8 @@
+﻿method,display_name,holdout_acc_r0_mean,holdout_acc_final_mean,holdout_acc_final_std,delta_holdout_acc_mean,holdout_f1_final_mean,holdout_f1_final_std,source_retention_final_mean,forgetting_drop_mean,pseudo_precision_mean,false_consensus_final_mean,modal_conflict_final_mean,ece_final_mean,err_high_conf_final_mean,prior_kl_final_mean,max_class_share_final_mean,firing_rate_final_mean,firing_rate_var_final_mean,anchor_kl_final_mean,total_rollbacks
+static_snn,Static-SNN (B0),81.42,81.42,4.29,0.0,80.0,4.47,99.91,0.0,0.0,0.99,68.83,0.1541,0.91,0.089,9.63,0.3271,0.02,0.0,0
+naive_self_train,Naive Self-Train (B1),81.42,76.48,2.5,-4.94,75.23,2.36,87.04,12.87,84.82,1.23,76.98,0.1537,50.38,0.079,13.89,0.3142,0.0158,1.8324,0
+compute_matched_tta,Compute-Matched TTA (B2),81.85,81.85,4.2,0.0,80.48,4.47,99.91,0.0,0.0,0.99,68.83,0.1832,0.26,0.0909,9.69,0.3271,0.02,0.0136,0
+ablation_cm_only,CM-Only (Abl-A: H1),81.42,86.48,2.88,5.06,85.51,2.58,97.31,2.59,91.57,0.74,68.21,0.0477,17.17,0.0302,10.31,0.3111,0.014,0.5348,0
+ablation_astro_only,Astro-Only (Abl-B: H2),81.42,85.68,3.29,4.26,84.91,3.28,98.89,1.02,91.04,0.99,65.8,0.1139,2.4,0.0492,10.99,0.2797,0.0075,0.1172,0
+ablation_cm_astro,CM+Astro Fixed (Abl-C: H3),81.42,85.86,3.57,4.44,84.86,3.35,99.72,0.19,92.85,0.74,65.37,0.1063,1.22,0.0436,10.31,0.2793,0.0066,0.1074,0
+astromod_rsi,AstroMod-RSI (Full: H4),81.42,85.25,3.34,3.83,84.28,3.69,99.44,0.46,92.08,0.93,66.23,0.097,2.73,0.0455,10.31,0.2853,0.0069,0.0982,0
